@@ -1,0 +1,40 @@
+*
+{
+    margin:0px;
+    padding:0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.navbar
+{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: red;
+    padding: 10px 20px;
+}
+
+.navbar td
+{
+vertical-align: middle;
+}
+
+.logo
+{
+    color:gold;
+    font-size:22px;
+    font-weight:bold;
+    text-decoration: none;
+}
+
+.nav-links
+{
+text-align: center;
+}
+
+.nav-links a
+{
+    color:white;
+    text-decoration: none;
+    margin:0 15px;
+    font
+}
