@@ -8,33 +8,432 @@
 .navbar
 {
     width: 100%;
+    height: 80px;
     border-collapse: collapse;
-    background-color: red;
-    padding: 10px 20px;
+    background-color: rgb(255, 255, 255);
+    position: sticky;
+    top:0;
 }
+
+html
+ {
+    scroll-behavior: smooth;
+}
+
 
 .navbar td
 {
 vertical-align: middle;
 }
 
+.navbar td img
+{
+    height: 80px;
+    width: 80px;
+    padding-left: 100px;
+}
+
 .logo
 {
-    color:gold;
+    color:rgb(0, 0, 0);
     font-size:22px;
     font-weight:bold;
     text-decoration: none;
 }
 
-.nav-links
+#nav-links
 {
 text-align: center;
 }
 
-.nav-links a
+#nav-links a
 {
-    color:white;
+    color:rgb(0, 0, 0);
     text-decoration: none;
+    padding: 10px;
     margin:0 15px;
-    font
+    font-size:16px;
+}
+
+#nav-links a:hover
+{
+    color:rgb(255, 255, 255);
+    border-radius: 5px;
+    background-color: rgb(0, 0, 0);
+}
+
+.login
+{
+    text-align: right;
+}
+
+.login a
+{
+    color:rgb(0, 0, 0);
+    text-decoration:none;
+    font-size:30px;
+    padding: 8px 16px;
+    border-radius:5px;
+}
+
+.login a:hover
+{
+    background-color: rgb(0, 0, 0);
+    color:rgb(255, 255, 255);
+}
+
+.slide1
+{
+    background-color: rgb(252, 252, 252);
+    width: 100%;
+    height: 700px;
+
+}
+    
+.slide1 tr
+{
+    vertical-align:middle;
+}
+.td-image img
+{
+    height: 550px;
+    display:flex;
+    padding-left: 80px;
+    justify-content: left;
+    transition: transform 0.3s ease;    
+}
+
+.td-words
+{
+    display: flex;
+    justify-content: right;
+    flex-direction: column;
+    padding-top:200px;
+}
+
+strong
+{
+    color:red;
+    font-size: larger;
+}
+
+.td-words a
+{
+    text-decoration: none;
+    font-size: xx-large;
+    color:black;
+    padding:2px;
+    border-radius: 10px;
+
+}
+
+.td-words a:hover
+{
+    color:rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+
+}
+
+.td-image img:hover
+{
+    transform:scale(1.2);
+}
+
+.slide2
+{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 900px;
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.aa
+{
+ padding:0px;
+ background-color: rgb(255, 255, 255);
+ align-items: center;
+}
+
+.aa img
+{
+    height: 400px;
+    width: 350px;
+    padding: 8px;
+    transition: transform 0.3s ease;
+}
+.aa h1
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+.aa strong
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+
+.aa bold
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+
+.aa:hover
+{
+    transform: scale(1.2);
+}
+
+.bb
+{
+ padding:0px;
+ background-color: rgb(255, 255, 255);
+ 
+}
+
+.bb img
+{
+    height: 400px;
+    width: 350px;
+    padding: 8px;
+    transition: transform 0.3s ease;
+}
+
+.bb:hover
+{
+    transform: scale(1.2);
+}
+
+.bb h1
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+
+.bb strong
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+
+.bb bold
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+.cc
+{
+    padding:0px;
+    background-color: rgb(255, 255, 255);
+}
+
+.cc img
+{
+    height: 400px;
+    width: 350px;
+    padding: 8px;
+    transition: transform 0.3s ease;
+}
+
+.cc h1
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+
+.cc strong
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+
+.cc bold
+{
+    display: flex;
+    color:rgb(0, 0, 0);
+    justify-content: center;
+}
+
+.cc:hover
+{
+    transform: scale(1.2);
+    
+}
+
+.slide3
+{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 600px;
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 0px;
+}
+
+.okay
+{
+    font-size: xx-large;
+    display:flex;
+    justify-content: center;
+}
+
+.qq
+{
+ background-color: rgb(255, 255, 255);
+ width: 350px;
+ height: 350px;
+ padding-left: 10px;
+ padding-right: 10px;
+ padding-top:5px;
+ padding-bottom: 10px;
+}
+
+.qq img
+{
+    height: 350px;
+    width: 350px;
+    display:flex;
+    justify-content: center;
+    padding-top: 5px;
+    transition: transform 0.3s ease;
+}
+
+.qq:hover
+{
+    transform: scale(1.2);
+}
+
+.qq h1
+{
+    color:rgb(0, 0, 0);
+    display:flex;
+    justify-content: center;
+}
+.qq p
+{
+    color:rgb(0, 0, 0);
+    display:flex;
+    justify-content: center;
+}
+.ww
+{
+    background-color: rgb(255, 255, 255);
+    width: 350px;
+    height: 350px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+.ww img
+{
+    height: 350px;
+    width: 350px;
+    display:flex;
+    justify-content: center;
+    padding-top:5px;
+    transition: transform 0.3s ease;
+}
+
+.ww:hover
+{
+    transform: scale(1.2);
+}
+
+.ww h1
+{
+    color:rgb(0, 0, 0);
+    display:flex;
+    justify-content: center;
+}
+.ww p
+{
+    color:rgb(0, 0, 0);
+    display:flex;
+    padding-bottom: 38px;
+    justify-content: center;
+}
+
+.ee
+{
+    background-color: rgb(255, 255, 255);
+    width: 350px;
+    height: 350px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top:5px;
+    padding-bottom: 10px;
+}
+
+.ee img
+{
+    height: 350px;
+    width: 350px;
+    display:flex;
+    justify-content: center;
+    padding-top:5px;
+    transition: transform 0.3s ease;
+}
+
+.ee:hover
+{
+    transform: scale(1.2);
+}
+
+.ee h1
+{
+    color:rgb(0, 0, 0);
+    display:flex;
+    justify-content: center;
+}
+.ee p
+{
+    color:rgb(0, 0, 0);
+    display:flex;
+    justify-content: center;
+    padding-bottom: 15px;
+}
+
+footer
+{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color:white;
+    padding: 30px;
+}
+
+.slide4
+{
+    width:100%;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.social
+{
+    display: flex;
+    justify-content:center;
+    flex-direction: row;
+}
+
+.social a
+{
+ height: 70px;
+ width:70px;
+ display: flex;
+ flex-direction: row;
 }
