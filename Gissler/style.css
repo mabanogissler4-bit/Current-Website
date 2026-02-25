@@ -420,20 +420,13 @@ footer
     background-color: rgb(255, 255, 255);
     display:flex;
     justify-content: space-around;
-    align-items: center;
+    align-items:center;
 }
 
-.social
-{
-    display: flex;
-    justify-content:center;
-    flex-direction: row;
-}
-
-.social a
+.social a img
 {
  height: 70px;
  width:70px;
  display: flex;
- flex-direction: row;
+ flex-direction:column;
 }
